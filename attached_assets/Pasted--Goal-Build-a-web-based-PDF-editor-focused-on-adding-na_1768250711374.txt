@@ -1,0 +1,50 @@
+🎯 **Goal:** Build a web-based PDF editor focused on adding names and signatures
+
+💡 **Project Description:**
+Create an interactive browser-based PDF editor that allows users to upload a PDF document, add their full name and electronic signature to any position, and then download the final PDF. The tool should be intuitive, fast, and require no external software installation.
+
+🔧 **Core Features Required:**
+1. File Upload:
+   - Users can upload a PDF file from their device or cloud storage.
+   - The PDF displays within the browser immediately after upload.
+
+2. Text Editing:
+   - Users can insert text anywhere on the PDF pages.
+   - Support custom text properties: font size, color, style.
+   - Ideally detect and allow editing of existing text if possible.
+
+3. Signature Support:
+   - Users can add a signature by:
+     • Drawing directly with a mouse or touch input.
+     • Typing and choosing from signature fonts.
+     • Uploading an image of their handwritten signature.
+   - Signatures must be movable and resizable.
+
+4. Form Field Support:
+   - Ability to create drag-and-drop form fields for name and signature.
+   - Optionally make interactive text fields that can be filled later.
+
+5. Export:
+   - Save and download the edited PDF with no loss of quality.
+   - Support exporting with the edits embedded in the PDF.
+
+6. UX & Security:
+   - Intuitive UI with drag-and-drop functionality.
+   - All editing happens in the browser; files are not permanently stored on a server.
+   - Works on modern desktop and mobile browsers.
+
+🔩 **Technical Stack Suggestions (but open to alternatives):**
+- PDF viewing: use PDF.js or equivalent.
+- PDF editing: use libraries like pdf-lib, PSPDFKit, PDFTron, or similar.
+- Frontend: modern stack (React/Vue/Next.js), with drag-and-drop UI.
+- Signature module: custom canvas or open source signature component.
+
+🎯 **Deliverables:**
+✔️ A fully working prototype with upload, edit name, add signature, and export PDF.
+✔️ Clear setup & deployment instructions.
+✔️ Documentation of libraries used and any limitations.
+
+🧪 **Optional Advanced Features (bonus):**
+• Add OCR support to edit scanned PDF text.
+• Save reusable signature profiles.
+• Offline support (PWA capability).
